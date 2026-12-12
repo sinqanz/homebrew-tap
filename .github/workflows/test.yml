@@ -1,0 +1,37 @@
+name: Test casks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Install every cask
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Tap this repository
+        run: |
+          mkdir -p "$(brew --repository)/Library/Taps/sinqanz"
+          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/sinqanz/homebrew-tap"
+
+      - name: Check style
+        run: brew style --cask Casks/*.rb
+
+      - name: Install Notch Island
+        run: |
+          brew install --cask sinqanz/tap/notch-island
+          test -d "/Applications/Notch Island.app"
+
+      - name: Install MacBuddy
+        run: |
+          brew install --cask sinqanz/tap/macbuddy
+          test -d "/Applications/MacBuddy.app"
