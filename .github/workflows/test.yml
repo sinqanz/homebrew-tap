@@ -24,7 +24,7 @@ jobs:
           ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/sinqanz/homebrew-tap"
 
       - name: Check style
-        run: brew style --cask Casks/*.rb
+        run: brew style sinqanz/tap/notch-island sinqanz/tap/macbuddy
 
       - name: Install Notch Island
         run: |
