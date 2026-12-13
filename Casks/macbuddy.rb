@@ -1,6 +1,6 @@
 cask "macbuddy" do
-  version "1.0"
-  sha256 "94fe2b8871cda1424ef275281bcc01d569ddd3c38c17a2e6548ea785d217c3ac"
+  version "1.1"
+  sha256 "f4239af2dbc7eb95bd2e6d18880971dea24bf34e9011a370bb4bc5c62750b08b"
 
   url "https://github.com/sinqanz/macbuddy/releases/download/v#{version}/MacBuddy-macos.dmg"
   name "MacBuddy"
