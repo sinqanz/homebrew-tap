@@ -1,6 +1,6 @@
 cask "notch-island" do
-  version "2.1"
-  sha256 "3a11b4730ce233b7cd5cf7d709581f7b93aef818ff0cd49890ba3f001818859a"
+  version "2.2"
+  sha256 "ed01f8fd7704253d481d815eedfa46a9743c052a00bf1d6ad9040adc757f4a05"
 
   url "https://github.com/sinqanz/notch-island/releases/download/v#{version}/NotchIsland-macos.dmg"
   name "Notch Island"
