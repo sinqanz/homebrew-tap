@@ -1,10 +1,10 @@
 cask "notch-island" do
-  version "2.2"
-  sha256 "ed01f8fd7704253d481d815eedfa46a9743c052a00bf1d6ad9040adc757f4a05"
+  version "4.0"
+  sha256 "d89280b593f40d7aadca36d5dc9a525b2eaa799c4317ec4266972bca3d919759"
 
   url "https://github.com/sinqanz/notch-island/releases/download/v#{version}/NotchIsland-macos.dmg"
   name "Notch Island"
-  desc "Notch-style music player that springs open at the top of the screen"
+  desc "Notch with live activities, a timer and a music player at the top of the screen"
   homepage "https://github.com/sinqanz/notch-island"
 
   livecheck do
