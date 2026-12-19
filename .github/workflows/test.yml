@@ -25,7 +25,7 @@ jobs:
           ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/sinqanz/homebrew-tap"
 
       - name: Check style
-        run: brew style sinqanz/tap/notch-island sinqanz/tap/macbuddy
+        run: brew style sinqanz/tap/notch-island sinqanz/tap/macbuddy sinqanz/tap/sheaf
 
       - name: Install Notch Island
         run: |
@@ -36,3 +36,8 @@ jobs:
         run: |
           brew install --cask sinqanz/tap/macbuddy
           test -d "/Applications/MacBuddy.app"
+
+      - name: Install Sheaf
+        run: |
+          brew install --cask sinqanz/tap/sheaf
+          test -d "/Applications/Sheaf.app"
